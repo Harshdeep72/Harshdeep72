@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="OSINT collection pipeline: fetch → validate → store → serve">
+  <title>OSINT collection pipeline</title>
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050a09"/>
+      <stop offset="0.5" stop-color="#07100e"/>
+      <stop offset="1" stop-color="#060a10"/>
+    </linearGradient>
+    <linearGradient id="fflow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="frule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="fgrid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <path d="M26 0H0V26" fill="none" stroke="#6ee7b7" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="fglow" cx="0.25" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="fframe">
+      <rect width="1200" height="240" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#fframe)">
+    <rect width="1200" height="240" fill="url(#fbg)"/>
+    <rect width="1200" height="240" fill="url(#fgrid)"/>
+    <rect width="1200" height="240" fill="url(#fglow)"/>
+
+    <text x="32" y="40" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" letter-spacing="3" fill="#6ee7b7" fill-opacity="0.8">// OSINT COLLECTION PIPELINE</text>
+    <text x="1168" y="40" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11.5" letter-spacing="1" fill="#64748b">python &#183; node &#183; postgres</text>
+    <rect x="32" y="54" width="1136" height="1" fill="url(#frule)" opacity="0.32"/>
+
+    <!-- connectors -->
+    <g stroke="url(#fflow)" stroke-width="1.6" fill="none">
+      <path d="M280 124H320"/>
+      <path d="M576 124H616"/>
+      <path d="M872 124H912"/>
+    </g>
+    <g fill="#34d399" fill-opacity="0.85">
+      <path d="M320 124l-6 -3.5v7z"/>
+      <path d="M616 124l-6 -3.5v7z"/>
+      <path d="M912 124l-6 -3.5v7z"/>
+    </g>
+
+    <circle r="3.2" fill="#6ee7b7">
+      <animateMotion dur="5s" repeatCount="indefinite" path="M280 124H912"/>
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.9;1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" letter-spacing="1.6" fill="#334155">
+      <text x="32" y="72">01</text>
+      <text x="328" y="72">02</text>
+      <text x="624" y="72">03</text>
+      <text x="920" y="72">04</text>
+    </g>
+
+    <g>
+      <rect x="32" y="80" width="248" height="92" rx="10" fill="#0a1512" stroke="#34d399" stroke-opacity="0.26"/>
+      <text x="50" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.2" fill="#6ee7b7">FETCH</text>
+      <text x="50" y="136" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#64748b">curl_cffi &#183; proxy pool</text>
+      <text x="50" y="154" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">rotating identities</text>
+    </g>
+    <g>
+      <rect x="328" y="80" width="248" height="92" rx="10" fill="#0a1512" stroke="#34d399" stroke-opacity="0.26"/>
+      <text x="346" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.2" fill="#6ee7b7">VALIDATE</text>
+      <text x="346" y="136" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#64748b">account + content status</text>
+      <text x="346" y="154" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">rate-limit aware</text>
+    </g>
+    <g>
+      <rect x="624" y="80" width="248" height="92" rx="10" fill="#0a1512" stroke="#34d399" stroke-opacity="0.26"/>
+      <text x="642" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.2" fill="#6ee7b7">STORE</text>
+      <text x="642" y="136" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#64748b">postgres &#183; drizzle orm</text>
+      <text x="642" y="154" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">dedupe &#183; schema</text>
+    </g>
+    <g>
+      <rect x="920" y="80" width="248" height="92" rx="10" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.30"/>
+      <text x="938" y="112" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" letter-spacing="1.2" fill="#7dd3fc">SERVE</text>
+      <text x="938" y="136" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#64748b">discord bot &#183; dashboard</text>
+      <text x="938" y="154" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#475569">queued at scale</text>
+    </g>
+
+    <rect x="32" y="196" width="1136" height="1" fill="url(#frule)" opacity="0.22"/>
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.1" fill="#475569">
+      <text x="32" y="218">built to hold 1000+ accounts in flight</text>
+      <circle cx="322" cy="214" r="2.2" fill="#34d399"/>
+      <text x="338" y="218">without a ban</text>
+    </g>
+    <text x="1168" y="218" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" letter-spacing="1.1" fill="#334155">checker &#183; outpost</text>
+  </g>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="238.5" rx="16" fill="none" stroke="#34d399" stroke-opacity="0.16"/>
+</svg>
