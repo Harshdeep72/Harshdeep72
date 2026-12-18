@@ -6,89 +6,37 @@
   <img src="assets/banner.svg" alt="Harshdeep72 — builds it, breaks it in the lab, writes it down" width="100%" />
 </picture>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=34D399&center=true&vCenter=true&width=640&lines=scraping+reddit+at+scale+without+a+ban;hardening+windows+one+.bat+at+a+time;then+writing+down+what+broke" alt="typing tagline" />
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=Harshdeep72&label=PROFILE+VIEWS&style=for-the-badge&color=047857" alt="profile views" />
-<img src="https://img.shields.io/github/followers/Harshdeep72?label=FOLLOWERS&style=for-the-badge&color=047857&labelColor=0b1220" alt="followers" />
-<img src="https://img.shields.io/badge/STATUS-BUILDS%20IN%20PUBLIC-38bdf8?style=for-the-badge&labelColor=0b1220" alt="status" />
-
-[**about**](#about) &nbsp;·&nbsp; [**stack**](#stack) &nbsp;·&nbsp; [**projects**](#projects) &nbsp;·&nbsp; [**pipeline**](#pipeline) &nbsp;·&nbsp; [**signal**](#signal)
+[**how I work**](#how-i-work) &nbsp;·&nbsp; [**shipping log**](#shipping-log) &nbsp;·&nbsp; [**projects**](#projects) &nbsp;·&nbsp; [**pipeline**](#pipeline) &nbsp;·&nbsp; [**toolkit**](#toolkit) &nbsp;·&nbsp; [**numbers**](#numbers)
 
 </div>
 
 <br />
 
-## about
+## how I work
 
-Most of what's here started as a problem I hit and refused to work around. A proctored
-exam app that wouldn't run on Arch. A school network that wouldn't stay locked down.
-A scraper that got banned after 40 requests. I build the fix, use it, then write the
-README that I wish had existed when I started — architecture, failure modes, and the
-bits that broke twice.
+Most repos here started as something that annoyed me enough to fix.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A proctored exam client that wouldn't install on Arch. A school network that ignored every
+lockdown I tried to apply. A scraper that got banned after forty requests. I build the
+thing, run it myself, then write down the part that broke twice — the proxy rotation, the
+rate-limit ceiling, the TLS interceptor that kills the proctoring engine on first boot.
 
-**Currently**<br />
-Shipping `outpostV2` — a Discord bot, API and admin dashboard for Reddit microtasks
-that has to survive 1000+ accounts in flight.
-
-**Operating rule**<br />
-If it isn't documented, it isn't finished.
-
-</td>
-<td width="50%" valign="top">
-
-```yaml
-handle:    Harshdeep72
-since:     2023
-mode:      build → break → document
-toolshed:  python · typescript · linux · .bat
-lab:       parrot os · virtualbox · esp32
-```
-
-</td>
-</tr>
-</table>
+The READMEs here are longer than usual on purpose. If you're the next person hitting the
+same wall, I'd rather you skip my mistakes than repeat them.
 
 ---
 
-## stack
+## shipping log
 
-<div align="center">
-
-<sub>**LANGUAGES & WEB**</sub>
-
-![Python](https://img.shields.io/badge/Python-0b1220?style=flat-square&logo=python&logoColor=34d399)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b1220?style=flat-square&logo=typescript&logoColor=34d399)
-![JavaScript](https://img.shields.io/badge/JavaScript-0b1220?style=flat-square&logo=javascript&logoColor=34d399)
-![HTML](https://img.shields.io/badge/HTML-0b1220?style=flat-square&logo=html5&logoColor=38bdf8)
-![Shell](https://img.shields.io/badge/Shell-0b1220?style=flat-square&logo=gnubash&logoColor=38bdf8)
-![Batch](https://img.shields.io/badge/Batchfile-0b1220?style=flat-square&logo=windows&logoColor=38bdf8)
-
-<sub>**BUILD & RUN**</sub>
-
-![Node.js](https://img.shields.io/badge/Node.js-0b1220?style=flat-square&logo=nodedotjs&logoColor=34d399)
-![React](https://img.shields.io/badge/React-0b1220?style=flat-square&logo=react&logoColor=34d399)
-![Next.js](https://img.shields.io/badge/Next.js-0b1220?style=flat-square&logo=nextdotjs&logoColor=34d399)
-![Vite](https://img.shields.io/badge/Vite-0b1220?style=flat-square&logo=vite&logoColor=34d399)
-![Express](https://img.shields.io/badge/Express-0b1220?style=flat-square&logo=express&logoColor=38bdf8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=38bdf8)
-![Docker](https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=38bdf8)
-![Fly.io](https://img.shields.io/badge/Fly.io-0b1220?style=flat-square&logo=flydotio&logoColor=38bdf8)
-
-<sub>**SECURITY & LAB**</sub>
-
-![Arch Linux](https://img.shields.io/badge/Arch%20%2F%20AUR-0b1220?style=flat-square&logo=archlinux&logoColor=34d399)
-![Parrot OS](https://img.shields.io/badge/Parrot%20OS-0b1220?style=flat-square&logo=linux&logoColor=34d399)
-![Wireshark](https://img.shields.io/badge/PCAP%20%2F%20Wireshark-0b1220?style=flat-square&logo=wireshark&logoColor=34d399)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-0b1220?style=flat-square&logo=virtualbox&logoColor=38bdf8)
-![ESP32](https://img.shields.io/badge/ESP32-0b1220?style=flat-square&logo=espressif&logoColor=38bdf8)
-
-</div>
+| when | what landed |
+| :-- | :-- |
+| 2025-03 | **[Music-app](https://github.com/Harshdeep72/Music-app)** — Next.js music player. First repo on this account. |
+| 2025-07 → 11 | **[esp32](https://github.com/Harshdeep72/esp32)** captive-portal login page, then **[CMS](https://github.com/Harshdeep72/CMS)** — a Python contact manager written to learn CLI design properly. |
+| 2025-12 | **[SYN-Flood-Lab](https://github.com/Harshdeep72/SYN-Flood-Lab)** — first controlled lab: SYN flood between Parrot OS guests over host-only networking, packet capture and forensic read-through. |
+| 2026-03 | **[portfolio](https://github.com/Harshdeep72/portfolio)** → **[portfoliov2](https://github.com/Harshdeep72/portfoliov2)**, plus **[music-bot](https://github.com/Harshdeep72/music-bot)** (discord.py, Docker, fly.io). |
+| 2026-05 | **[network-plus-garden](https://github.com/Harshdeep72/network-plus-garden)** — 257 Network+ notes with a knowledge graph, quiz and study timer. Then **[outpost](https://github.com/Harshdeep72/outpost)** → **[outpostV2](https://github.com/Harshdeep72/outpostV2)**. |
+| 2026-06 | Reddit/OSINT run: **[redditapi](https://github.com/Harshdeep72/redditapi)**, **[checker](https://github.com/Harshdeep72/checker)**, **[reddit-inspector](https://github.com/Harshdeep72/reddit-inspector)**. |
+| 2026-07 | **[automated-endpoint-hardening](https://github.com/Harshdeep72/automated-endpoint-hardening)** and **[codetantra-sea](https://github.com/Harshdeep72/codetantra-sea)** — the two that started as "this doesn't work on my machine". |
 
 ---
 
@@ -98,47 +46,21 @@ lab:       parrot os · virtualbox · esp32
 
 | project | what it is | built with |
 | :-- | :-- | :-- |
-| **[codetantra-sea](https://github.com/Harshdeep72/codetantra-sea)** | Arch Linux `PKGBUILD` and deployment suite for the CodeTantra Secure Exam App — maps the official Debian release onto Arch paths, patches the TLS cert handling that breaks the proctoring engine, and ships as a clean AUR package. | `Shell` `Arch` |
-| **[automated-endpoint-hardening](https://github.com/Harshdeep72/automated-endpoint-hardening)** | Windows endpoint hardening suite — SSID whitelisting, ad-hoc network blocking, policy enforcement, and a rollback script so a bad policy never leaves a machine stranded. | `Batchfile` |
-| **[SYN-Flood-Lab](https://github.com/Harshdeep72/SYN-Flood-Lab)** | SYN flood DoS simulation in a controlled Parrot OS lab over VirtualBox host-only networking, with the packet capture and forensic read-through of what actually happened on the wire. | `Lab` `PCAP` |
-| **[network-plus-garden](https://github.com/Harshdeep72/network-plus-garden)** | CyberNet — a CompTIA Network+ (N10-009) digital garden: 257 notes, a knowledge graph between concepts, practice quiz and study timer. | `TypeScript` `React` |
+| **[codetantra-sea](https://github.com/Harshdeep72/codetantra-sea)** | Arch Linux `PKGBUILD` and deployment suite for the CodeTantra Secure Exam App — maps the official Debian release onto Arch paths, patches the TLS cert handling that breaks the proctoring engine, ships AUR-ready. | `Shell` `Arch` |
+| **[automated-endpoint-hardening](https://github.com/Harshdeep72/automated-endpoint-hardening)** | Windows endpoint hardening suite — SSID whitelisting, ad-hoc network blocking, policy enforcement, and a rollback script so a bad policy never strands a machine. | `Batchfile` |
+| **[SYN-Flood-Lab](https://github.com/Harshdeep72/SYN-Flood-Lab)** | SYN flood DoS simulation on Parrot OS over VirtualBox host-only networking, with packet capture and the forensic read-through of the wire. | `Lab` `PCAP` |
+| **[network-plus-garden](https://github.com/Harshdeep72/network-plus-garden)** | CyberNet — CompTIA Network+ (N10-009) digital garden: 257 notes, a knowledge graph between concepts, practice quiz and study timer. | `TypeScript` `React` |
 
 **tooling & bots**
 
 | project | what it is | built with |
 | :-- | :-- | :-- |
-| **[outpostV2](https://github.com/Harshdeep72/outpostV2)** | Reddit microtasks platform in one pnpm monorepo — discord.js v14 bot, Express 5 API, React 19 admin dashboard, Drizzle ORM on Postgres (Neon), Python `curl_cffi` validation pipeline, proxy pools and background schedulers. | `TypeScript` `Node` |
-| **[checker](https://github.com/Harshdeep72/checker)** | Reddit stealth checker built to track 1,000+ accounts, posts and comments without getting rate-limited — virtualized React UI, queue runner, per-item status instead of one bulk `Promise.all`. | `React` `Vite` |
-| **[reddit-inspector](https://github.com/Harshdeep72/reddit-inspector)** | Bulk audit system for Reddit content status and author verification states, with layered scrape-bypass, database integrations and a full architecture manual. | `Python` |
+| **[outpostV2](https://github.com/Harshdeep72/outpostV2)** | Reddit microtasks platform in one pnpm monorepo — discord.js v14 bot, Express 5 API, React 19 admin dashboard, Drizzle ORM on Postgres (Neon), Python `curl_cffi` validation pipeline, proxy pools, background schedulers. | `TypeScript` `Node` |
+| **[checker](https://github.com/Harshdeep72/checker)** | Reddit stealth checker for 1,000+ accounts, posts and comments without rate-limit lockout — virtualized React UI, queue runner, per-item status instead of one bulk `Promise.all`. | `React` `Vite` |
+| **[reddit-inspector](https://github.com/Harshdeep72/reddit-inspector)** | Bulk audit of Reddit content status and author verification states — layered scrape bypass, database integrations, full architecture manual with mermaid diagrams. | `Python` |
 | **[redditapi](https://github.com/Harshdeep72/redditapi)** | RedditOSINT API packaged and deployed as a Docker service. | `Python` `Docker` |
 
-**smaller things**
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[music-bot](https://github.com/Harshdeep72/music-bot)**<br />
-<sub>discord.py music bot, cogs + fly.io deploy</sub>
-
-**[Music-app](https://github.com/Harshdeep72/Music-app)**<br />
-<sub>Next.js player</sub>
-
-**[esp32](https://github.com/Harshdeep72/esp32)**<br />
-<sub>captive-portal login page</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[portfolio](https://github.com/Harshdeep72/portfolio)** · **[portfoliov2](https://github.com/Harshdeep72/portfoliov2)**<br />
-<sub>Next.js and Vite/React portfolio builds</sub>
-
-**[CMS](https://github.com/Harshdeep72/CMS)**<br />
-<sub>Python CLI contact manager</sub>
-
-</td>
-</tr>
-</table>
+<sub>smaller: [music-bot](https://github.com/Harshdeep72/music-bot) · [Music-app](https://github.com/Harshdeep72/Music-app) · [esp32](https://github.com/Harshdeep72/esp32) · [portfolio](https://github.com/Harshdeep72/portfolio) · [portfoliov2](https://github.com/Harshdeep72/portfoliov2) · [CMS](https://github.com/Harshdeep72/CMS)</sub>
 
 ---
 
@@ -146,43 +68,42 @@ lab:       parrot os · virtualbox · esp32
 
 <img src="assets/flow.svg" alt="OSINT collection pipeline: fetch → validate → store → serve" width="100%" />
 
-The part that took the most rewrites wasn't the scraping, it was staying alive while
-doing it: rotate identities, validate before you spend a request, dedupe before you
-write, and never let a queue grow faster than it drains.
+The scraping wasn't the hard part — staying alive while doing it was. Rotate identities,
+validate before you spend a request, dedupe before you write, and never let the queue
+grow faster than it drains.
 
 ---
 
-## signal
+## toolkit
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,nodejs,docker,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,react,nextjs,nodejs,docker,linux&theme=light" alt="python, typescript, javascript, react, nextjs, nodejs, docker, linux" />
+</picture>
+
+**Also in the shed** — pnpm monorepos, Vite, Express 5, Drizzle ORM, PostgreSQL (Neon),
+Fly.io, Arch packaging (AUR), Parrot OS, VirtualBox, Wireshark/PCAP, ESP32
+
+---
+
+## numbers
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Harshdeep72&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=34D399&icon_color=38BDF8&text_color=94A3B8&v=3" alt="github stats" height="168" />
-<img src="https://streak-stats.demolab.com?user=Harshdeep72&hide_border=true&background=0D1117&ring=34D399&fire=38BDF8&currStreakLabel=6EE7B7&sideLabels=94A3B8&dates=475569&currStreakNum=E2E8F0&sideNums=E2E8F0" alt="streak" height="168" />
+<img src="https://streak-stats.demolab.com?user=Harshdeep72&hide_border=true&background=0D1117&ring=34D399&fire=38BDF8&currStreakLabel=6EE7B7&sideLabels=94A3B8&dates=475569&currStreakNum=E2E8F0&sideNums=E2E8F0" alt="streak" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshdeep72&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=94A3B8&v=4" alt="top languages" height="165" />
 
 <br />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshdeep72&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=34D399&text_color=94A3B8&v=3" alt="top languages" height="168" />
-
-<br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Harshdeep72&theme=tokyonight" alt="profile summary" width="98%" />
-
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Harshdeep72/Harshdeep72/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Harshdeep72/Harshdeep72/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Harshdeep72/Harshdeep72/output/github-snake.svg" width="100%" />
-</picture>
+<img src="https://raw.githubusercontent.com/Harshdeep72/Harshdeep72/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution calendar" width="98%" />
 
 </div>
 
-<br />
+---
 
 <div align="center">
 
-<sub>`build → break → document`</sub>
-
-<sub>the lab notes are the deliverable.</sub>
+<sub>the banner, the flow diagram and the boot log are hand-built SVG in `assets/` — no generator, no template.</sub>
+<sub>the 3D contribution calendar is rebuilt nightly by a workflow; everything else is mine.</sub>
 
 </div>
